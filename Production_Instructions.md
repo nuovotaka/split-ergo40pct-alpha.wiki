@@ -2,6 +2,7 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 
 こちらは　 Split-ergo40pct-alpha の制作ガイドになります。
 
+<details><summary>【目次】</summary>
 <!-- TOC depthfrom:1 orderedlist:true -->
 
 - [1. 基板の確認](#1-%E5%9F%BA%E6%9D%BF%E3%81%AE%E7%A2%BA%E8%AA%8D)
@@ -39,7 +40,6 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 - [9. Split-ergo40pct-alpha の使い方](#9-split-ergo40pct-alpha-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
   - [9.1. キーコードについて](#91-%E3%82%AD%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
-<!-- /TOC -->
 <!-- /TOC -->
 
 </details>
