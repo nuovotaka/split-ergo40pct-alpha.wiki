@@ -46,6 +46,8 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 
 ![完成写真](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-06-15%2013%2053%2040.jpg)
 
+※ こちらは完成写真になります。（参考）
+
 # 1. 基板の確認
 
 商品が届きましたら同梱品の確認をお願いします。
@@ -64,6 +66,8 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 部品調達先の敬称は略させていただきます。
 
 組み立て前に下記の部品をご準備ください。
+※ 画像は、左手側のみを掲載しています。
+
 ![必須部品](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2045%2011.jpg)
 
 | 名前                              | 数          | 調達先                | 備考                              |
@@ -96,7 +100,7 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 ## 2.2. ソフトウェア (ファームウェア)
 
 Split-ergo40pct-alpha を動作させるには、ご準備いただいた コントローラー へファームウェアの書き込みが必要です。
-こちらで準備したソフトウェアがありますのでそちらを[Releases]()よりダウンロードして書き込みを行なってください。
+こちらで準備したソフトウェアがありますのでそちらを[Releases](https://github.com/nuovotaka/split-ergo40pct-alpha/releases)よりダウンロードして書き込みを行なってください。
 ソフトの書き込みについての詳細は [4. テスト](#4-%E3%83%86%E3%82%B9%E3%83%88) にてソフトウェアの書き込みを行いますのでそれまでお待ちください。
 
 # 3. 実装
@@ -121,11 +125,13 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 取り付けは、左右どちらから始めても構いませんがテストを行う段階で左右どちらもソケットを取り付けてあること。
 
 ![基板の表面　左手側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2045%2022.jpg)
+こちらは左手側の表面になります。
 
 ![基板　裏側　左手側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2045%2032.jpg)
 写真ではすでにソケットが付いていますがコントローラーを取り付ける位置が明示されている方が裏側になります。
 
 ![キーソケット](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2057%2053.jpg)
+キーソケット
 
 ![キーソケットの向き](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2058%2004.jpg)
 こちらの突起のある方が基板の表側になるように基板の裏からソケットをつけるようにしてください。
@@ -135,7 +141,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 - 予備はんだだけで取り付けが終わっていないか確認をしてください。取り付け不良の原因となります。
 
 ![ソケットが基板と並行か？](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2047%2022.jpg)
-
+キーソケットが基板と並行か？
 ※ 注意点は、ソケットが取り付けの穴にハマっておらず浮いた状態では最後の組み立て時にキースイッチがはまらなくなりますのでしっかりと基板に接しているか確認してください。
 
 ## 3.3. コントローラーへコンスルー を取り付け
@@ -148,10 +154,13 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 ![コントローラーを基板の裏からこの向きで取り付けます](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2047%2054.jpg)
 
 ![コントローラーにコンスルーを取り付けた状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2048%2054.jpg)
+コントローラーにコンスルーを取り付けた状態
 
 ![コンスルーのピン窓がどちらもこちらを向いている状態で取り付ける](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2049%2003.jpg)
+コンスルーのピン窓がどちらもこちらを向いている状態で取り付ける
 
 ![コンスルーはキーピッチが１９mmなので両サイドの丸穴を使う](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2051%2041.jpg)
+コンスルーの取り付け位置
 
 - コントローラー とコンスルーをはんだで取り付けます。
 - ピン数が多いのでコンスルーと コントローラー が浮かないように四隅を取り付けてください。（対角線上のピンから順番に取り付ける）
@@ -165,6 +174,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 青い色の方が上になるように取り付けます。
 
 ![コンタクトタイプータイプ A で同じ側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2025%2005.jpg)
+コンタクトタイプ　タイプ　 A 　同じ側のケーブルになります。
 
 - [組み立て](https://github.com/sekigon-gonnoc/auto-kdk/blob/master/manual/TrackBall.md#%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
 
@@ -192,6 +202,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ## 3.6. コントローラーの電池接続コネクタと電池のコネクタを確認する
 
+基板からコントローラーを取り外し以下の作業を行う。
 ![コントローラーのスイッチの右にあるのが電池コネクタ](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2051%2041.jpg)
 
 ![コネクタは上側に切り欠きがある](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2052%2002.jpg)
@@ -202,8 +213,10 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 商品を購入した状態では、プラス、マイナスが逆になっている場合がありますので極性を確認してください。
 
 ![電池コネクタの正しい極性](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2053%2013.jpg)
+電池コネクタの正しい極性
 
 ![コネクタのコードをピンを押さえて入れ替える](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2053%2053.jpg)
+コネクタのコードをピンを押さえて入れ替える。
 くれぐれもショートにはお気を付けてください。
 
 # 4. テスト
@@ -218,8 +231,10 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 複数箇所にキースイッチを取り付けます。（できるだけキーマップで、アルファベットがある位置が良いと思います）
 
 ![キースイッチの取り付け](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2000%2015.jpg)
+キースイッチの取り付け
 
 ![できるだけ列をバラバラにしましょう](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2002%2057.jpg)
+列をバラバラに取り付けましょう
 
 ![コントローラーを取り付けます](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2003%2014.jpg)
 テキストエディタやメモ帳などに文字が入力されることを確認します。ひとまず何かしらの文字が入力されて コントローラー が動作しているかだけご確認ください。
@@ -250,6 +265,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 PCB 基板、コントローラーや電池が収納できるようになっているモノをボトムプレートと呼びます。
 
 ![ボトムプレートに基板、コントローラー、電池が収まった状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2014%2044.jpg)
+ボトムプレートに基板、コントローラー、電池が収まった状態
 
 ## 7.3. 組み立て
 
@@ -258,6 +274,7 @@ PCB 基板、コントローラーや電池が収納できるようになって�
 その時、[手前側のノッチのある方](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2015%2036.jpg)から合わせ最後に[上部](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2016%2012.jpg)を組み付けます。
 
 ![ケースの上部](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2016%2043.jpg)
+ケースの上部
 
 ## 7.4. スイッチの取り付け
 
@@ -265,6 +282,7 @@ PCB 基板、コントローラーや電池が収納できるようになって�
 取り付け時は垂直にスイッチを取り付けるようにしてください。
 
 ![四角にスイッチを取り付けた状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2017%2046.jpg)
+四角にスイッチを取り付けた状態
 
 傾けて取り付けますとスイッチについているピンが曲がったり折れたりしてソケットに入らなくなります。
 ソケットとピンがうまくはまっていない場合は、キーが反応しなかったりその他の不具合の原因となります。
@@ -301,6 +319,7 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 ## 8.2.3. キー配列の変更
 
 [Keymap-editor](https://github.com/nickcoutsos/keymap-editor) Github のページの README をよく読み [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) にアクセスしてキーマップを変更してください。
+キーマップ変更後は、ソフトウエアの書き換えが必要になります。
 
 # 9. Split-ergo40pct-alpha の使い方
 
