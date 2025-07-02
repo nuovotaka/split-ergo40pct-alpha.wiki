@@ -1,13 +1,12 @@
 Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
+
 こちらは　 Split-ergo40pct-alpha の制作ガイドになります。
 
-<details><summary>【目次】</summary>
 <!-- TOC depthfrom:1 orderedlist:true -->
 
 - [1. 基板の確認](#1-%E5%9F%BA%E6%9D%BF%E3%81%AE%E7%A2%BA%E8%AA%8D)
   - [1.1. 同梱品](#11-%E5%90%8C%E6%A2%B1%E5%93%81)
   - [1.2. 部材調達部品](#12-%E9%83%A8%E6%9D%90%E8%AA%BF%E9%81%94%E9%83%A8%E5%93%81)
-  - [1.3. 組み立て後でも取り付けられる部品](#13-%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E5%BE%8C%E3%81%A7%E3%82%82%E5%8F%96%E3%82%8A%E4%BB%98%E3%81%91%E3%82%89%E3%82%8C%E3%82%8B%E9%83%A8%E5%93%81)
 - [2. 準備](#2-%E6%BA%96%E5%82%99)
   - [2.1. 必要な工具](#21-%E5%BF%85%E8%A6%81%E3%81%AA%E5%B7%A5%E5%85%B7)
   - [2.2. ソフトウェア ファームウェア](#22-%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2-%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2)
@@ -41,12 +40,11 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
   - [9.1. キーコードについて](#91-%E3%82%AD%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 <!-- /TOC -->
+<!-- /TOC -->
 
 </details>
 
 ![完成写真](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-06-15%2013%2053%2040.jpg)
-
-※　写真はフルオプションのものです。
 
 # 1. 基板の確認
 
@@ -74,25 +72,15 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 | コンスルー                        |             | キットに同梱          |                                   |
 | Choc v2 Low Profile Switch Socket | 54 個+      | 遊舎工房など          |                                   |
 | Low Profile キースイッチ          | 54 個+      | 遊舎工房など          |                                   |
+| Low Profile キーキャップ          | 54 個+      | 遊舎工房など          | 1U サイズをお選びください         |
 | USB ケーブル                      | 1 本        | 遊舎工房、Amazon など | パソコンに対応したケーブル        |
-
-## 1.3. 組み立て後でも取り付けられる部品
-
-部品調達先の敬称は略させていただきます。
-以下の部品が必要になります。
-
-| 名前                  | 数     | 調達先                      | 備考                      |
-| :-------------------- | :----- | :-------------------------- | :------------------------ |
-| Mx 互換のキーキャップ | 32 個+ | 遊舎工房, talpkeyboard など | 1U サイズをお選びください |
 
 # 2. 準備
 
 ## 2.1. 必要な工具
 
 組み立てに下記の工具が必要です。
-[遊舎工房](https://shop.yushakobo.jp/products/a9900to?variant=49893653086439)さんの入門セットでも良いです。
-
-![工具一式](https://shop.yushakobo.jp/products/a9900to)
+[遊舎工房](https://shop.yushakobo.jp/products/a9900to)さんの入門セットでも良いです。
 
 | 名称                       | 入門セットに含まれているもの | 備考 |
 | :------------------------- | :--------------------------- | :--- |
@@ -109,7 +97,7 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 
 Split-ergo40pct-alpha を動作させるには、ご準備いただいた コントローラー へファームウェアの書き込みが必要です。
 こちらで準備したソフトウェアがありますのでそちらを[Releases]()よりダウンロードして書き込みを行なってください。
-ソフトの書き込みについての詳細は [6.3. テスト](#63-%E3%83%86%E3%82%B9%E3%83%88) にてチェック用のソフトウェアの書き込みを行いますのでそれまでお待ちください。
+ソフトの書き込みについての詳細は [4. テスト](#4-%E3%83%86%E3%82%B9%E3%83%88) にてソフトウェアの書き込みを行いますのでそれまでお待ちください。
 
 # 3. 実装
 
@@ -173,14 +161,14 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ## 3.4. トラックボール
 
-- [FFC ケーブル](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2024%2049.jpg)
+- ![FFC ケーブル](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2024%2049.jpg)
   青い色の方が上になるように取り付けます。
 
-- [コンタクトタイプータイプ A で同じ側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2025%2005.jpg)
+- ![コンタクトタイプータイプ A で同じ側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2025%2005.jpg)
 
-- [組み立て](https://github.com/sekigon-gonnoc/auto-kdk/blob/master/manual/TrackBall.md#%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
+- ![組み立て](https://github.com/sekigon-gonnoc/auto-kdk/blob/master/manual/TrackBall.md#%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
 
-- [黒色のフラップをあげてケーブルを奥まで差し込みフラップを下ろして接続完了の状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2030%2052.jpg)
+- ![黒色のフラップをあげてケーブルを奥まで差し込みフラップを下ろして接続完了の状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2030%2052.jpg)
   コントローラーの画像ですが、マウスモジュールも同様です。
 
 ## 3.4.1. 支持球の取り付け
@@ -193,7 +181,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ## 3.4.3. 接続完了
 
-- [コントローラーとモジュールの状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2031%2018.jpg)
+- ![コントローラーとモジュールの状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2031%2018.jpg)
 
 ## 3.5. 全ての部品が取り付けできているか確認
 
@@ -283,7 +271,7 @@ PCB 基板、コントローラーや電池が収納できるようになって�
 
 ## 7.5. 組み立て完了
 
-- [完了](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2035%2006.jpg)
+- ![完了](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2035%2006.jpg)
 
 # 8. ソフトウェアの導入
 
