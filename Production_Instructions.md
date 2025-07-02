@@ -35,9 +35,9 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
   - [6.6. 組み立て完了](#66-%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E5%AE%8C%E4%BA%86)
 - [7. ソフトウェアの導入](#7-%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E5%B0%8E%E5%85%A5)
   - [7.1. ZMK](#71-zmk)
-    - [7.1.1. 書き込み方法](#711-%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E6%96%B9%E6%B3%95)
-    - [7.1.2. ブルートゥースのペアリング](#712-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%88%E3%82%A5%E3%83%BC%E3%82%B9%E3%81%AE%E3%83%9A%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0)
-  - [7.2. キー配列の変更](#72-%E3%82%AD%E3%83%BC%E9%85%8D%E5%88%97%E3%81%AE%E5%A4%89%E6%9B%B4)
+  - [7.2. 書き込み方法](#72-%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E6%96%B9%E6%B3%95)
+  - [7.3. ブルートゥースのペアリング](#73-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%88%E3%82%A5%E3%83%BC%E3%82%B9%E3%81%AE%E3%83%9A%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0)
+  - [7.4. キー配列の変更](#74-%E3%82%AD%E3%83%BC%E9%85%8D%E5%88%97%E3%81%AE%E5%A4%89%E6%9B%B4)
 - [8. Split-ergo40pct-alpha の使い方](#8-split-ergo40pct-alpha-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
   - [8.1. キーコードについて](#81-%E3%82%AD%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
@@ -301,16 +301,16 @@ PCB 基板、コントローラーや電池が収納できるようになって�
 
 - ![完了](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2035%2006.jpg)
 
-# 8. ソフトウェアの導入
+# 7. ソフトウェアの導入
 
 ソフトウェアの導入です。
 
-## 8.1. ZMK
+## 7.1. ZMK
 
 Split-ergo40pct-alpha は ZMK ファームウェアに対応しています。
 Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/split-ergo40pct-alpha/releases) よりファームをダウンロードしていただき、左右のファイルがありますのでそれぞれに間違えないように書き込みを行なってください。
 
-### 書き込み方法
+## 7.2. 書き込み方法
 
 1. スイッチをオフにする。
 2. USB ケーブルを コントローラーと PC と接続する。
@@ -321,17 +321,17 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 エラー等が出力された場合は、[ZMK firmware Flashing Issues](https://zmk.dev/docs/troubleshooting/flashing-issues) を確認ください。
 不安な場合は、reset というファイル名のついたファイルがありますからそれを一度書き込んで、再接続の後、正しいファイルを書き込みます。
 
-### ブルートゥースのペアリング
+## 7.3. ブルートゥースのペアリング
 
 「split-ergo40pct」というデバイス名になります。
 こちらを PC とペアリングしてください。
 
-## 8.2.3. キー配列の変更
+## 7.4. キー配列の変更
 
 [Keymap-editor](https://github.com/nickcoutsos/keymap-editor) Github のページの README をよく読み [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) にアクセスしてキーマップを変更してください。
 キーマップ変更後は、ソフトウエアの書き換えが必要になります。
 
-# 9. Split-ergo40pct-alpha の使い方
+# 8. Split-ergo40pct-alpha の使い方
 
 - レイヤーは 4 つ設定していますが増やすことも可能です。
 - レイヤーに割り当てているキーに関しては、レイヤーを切り替えた時にその割り当てのキーには別のキーを割り当てない方が良いです。
@@ -340,6 +340,6 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 Split-ergo40pct-alpha についてのご質問や不具合等については Github の [Discussions](https://github.com/nuovotaka/split-ergo40pct-alpha/discussions) や issues へご投稿ください。
 日本語でどうぞ。なるべく早くご回答させていただきます。
 
-## 9.1. キーコードについて
+## 8.1. キーコードについて
 
 [ZMK KEYCODE](https://zmk.dev/docs/keymaps/list-of-keycodes)のサイトを参照のこと。詳しく解説されています。
