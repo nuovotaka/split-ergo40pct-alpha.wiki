@@ -161,15 +161,15 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ## 3.4. トラックボール
 
-- ![FFC ケーブル](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2024%2049.jpg)
-  青い色の方が上になるように取り付けます。
+![FFC ケーブル](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2024%2049.jpg)
+青い色の方が上になるように取り付けます。
 
-- ![コンタクトタイプータイプ A で同じ側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2025%2005.jpg)
+![コンタクトタイプータイプ A で同じ側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2025%2005.jpg)
 
-- ![組み立て](https://github.com/sekigon-gonnoc/auto-kdk/blob/master/manual/TrackBall.md#%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
+- [組み立て](https://github.com/sekigon-gonnoc/auto-kdk/blob/master/manual/TrackBall.md#%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
 
-- ![黒色のフラップをあげてケーブルを奥まで差し込みフラップを下ろして接続完了の状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2030%2052.jpg)
-  コントローラーの画像ですが、マウスモジュールも同様です。
+![黒色のフラップをあげてケーブルを奥まで差し込みフラップを下ろして接続完了の状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2030%2052.jpg)
+コントローラーの画像ですが、マウスモジュールも同様です。
 
 ## 3.4.1. 支持球の取り付け
 
@@ -181,7 +181,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ## 3.4.3. 接続完了
 
-- ![コントローラーとモジュールの状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2031%2018.jpg)
+![コントローラーとモジュールの状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2031%2018.jpg)
 
 ## 3.5. 全ての部品が取り付けできているか確認
 
