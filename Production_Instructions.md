@@ -337,7 +337,7 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 - レイヤーに割り当てているキーに関しては、レイヤーを切り替えた時にその割り当てのキーには別のキーを割り当てない方が良いです。
 
 以上で Split-ergo40pct-alpha の制作ガイドは終了です。
-Split-ergo40pct-alpha についてのご質問や不具合等については Github の [Discussions](https://github.com/nuovotaka/split-ergo40pct-alpha/discussions) へご投稿ください。
+Split-ergo40pct-alpha についてのご質問や不具合等については Github の [Discussions](https://github.com/nuovotaka/split-ergo40pct-alpha/discussions) や issues へご投稿ください。
 日本語でどうぞ。なるべく早くご回答させていただきます。
 
 ## 9.1. キーコードについて
