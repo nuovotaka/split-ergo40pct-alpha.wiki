@@ -162,7 +162,7 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 ![コンスルーのピン窓がどちらもこちらを向いている状態で取り付ける](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2049%2003.jpg)
 コンスルーのピン窓がどちらもこちらを向いている状態で取り付ける
 
-![コンスルーはキーピッチが１９mmなので両サイドの丸穴を使う](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2051%2041.jpg)
+![コンスルーはキーピッチが１９mmなので両サイドの丸穴を使う](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/2feefa32c81d4cb1b458a45cba1728d7fa9a1686/Doc/images/2025-07-02%2013%2051%2041.jpg)
 コンスルーの取り付け位置
 
 - コントローラー とコンスルーをはんだで取り付けます。
