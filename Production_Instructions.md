@@ -164,6 +164,10 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 こちらは左手側の表面になります。
 
 ![基板　裏側　左手側](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2045%2032.jpg)
+
+> [!NOTE]
+> コントローラーを取り付ける位置の穴に半田が付かないようにマスキングテープで穴を塞ぐ
+
 写真ではすでにソケットが付いていますがコントローラーを取り付ける位置が明示されている方が裏側になります。
 
 ![キーソケット](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2057%2053.jpg)
@@ -184,12 +188,16 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ## 3.3. コントローラーへコンスルー を取り付け
 
-コンスルーを基板におもて面から取り付けます。（向きにご注意ください。）
-後で抜き差しできるようにコンスルーと基板ははんだ付けしませんのでご注意ください。
+コンスルーを PCB 基板に裏面から取り付けます。（向きにご注意ください。）
 
-はんだ付けするのはコンスルーと コントローラー だけです。
+> [!WARNING]
+> 後で抜き差しできるようにコンスルーと PCB 基板ははんだ付けしませんのでご注意ください。
+
+> [!IMPORTANT]
+> はんだ付けするのはコンスルーと コントローラー だけです。
 
 ![コントローラーを基板の裏からこの向きで取り付けます](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2047%2054.jpg)
+コントローラー、コンスルーと PCB 基板
 
 ![コントローラーにコンスルーを取り付けた状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2048%2054.jpg)
 コントローラーにコンスルーを取り付けた状態
