@@ -280,7 +280,12 @@ PCB 基板、コントローラーや電池が収納できるようになって�
 
 ボトムプレートに基板、コントローラー、電池を取り付けプレート内に納めます。
 上からトッププレートを合わせ組み付けます。
-その時、[手前側のノッチのある方](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2015%2036.jpg)から合わせ最後に[上部](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2016%2012.jpg)を組み付けます。
+その時、手前側のノッチのある方から合わせ最後に上部を組み付けます。
+
+![手前側のノッチのある方](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2015%2036.jpg)
+手前側
+![上部](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2016%2012.jpg)
+上部
 
 ![ケースの上部](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2016%2043.jpg)
 ケースの上部
@@ -333,6 +338,11 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 
 [Keymap-editor](https://github.com/nickcoutsos/keymap-editor) Github のページの README をよく読み [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) にアクセスしてキーマップを変更してください。
 キーマップ変更後は、ソフトウエアの書き換えが必要になります。
+
+> [!NOTE]
+> 動画で使い方を徹底解説しているのがありましたので参考までに。
+> 繊細ガジェットレビュー さんの Youtube が参考になると思います。
+> [How to use Keymap Editor](https://www.youtube.com/watch?v=gD6gS43Troc)
 
 # 8. Split-ergo40pct-alpha の使い方
 
