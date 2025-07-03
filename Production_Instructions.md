@@ -1,6 +1,6 @@
 Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 
-こちらは　 Split-ergo40pct-alpha の制作ガイドになります。
+こちらは　[Auto-KDK](https://booth.pm/ja/items/6604431) よって作成されたキーボード、 「Split-ergo40pct-alpha」 の制作ガイドになります。
 
 <details><summary>【目次】</summary>
 <!-- TOC depthfrom:1 orderedlist:true -->
@@ -143,7 +143,9 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 ![ソケットが基板と並行か？](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2013%2047%2022.jpg)
 キーソケットが基板と並行か？
-※ 注意点は、ソケットが取り付けの穴にハマっておらず浮いた状態では最後の組み立て時にキースイッチがはまらなくなりますのでしっかりと基板に接しているか確認してください。
+
+> [!注意]
+> ソケットが取り付けの穴にハマっておらず浮いた状態では最後の組み立て時にキースイッチがはまらなくなりますのでしっかりと基板に接しているか確認してください。
 
 ## 3.3. コントローラーへコンスルー を取り付け
 
@@ -167,7 +169,8 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 - ピン数が多いのでコンスルーと コントローラー が浮かないように四隅を取り付けてください。（対角線上のピンから順番に取り付ける）
 - 残りのピンをはんだ付けしていきます。
 
-※ コントローラー が故障した場合にも取り替えが可能になりますので基板とコンスルーをはんだ付けしないでください。
+> [!重要]
+> コントローラー が故障した場合にも取り替えが可能になりますので基板とコンスルーをはんだ付けしないでください。
 
 ## 3.4. トラックボール
 
@@ -237,8 +240,8 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 ![キースイッチの取り付け](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2000%2015.jpg)
 キースイッチの取り付け。ピンが２本のモノと３本のモノがありますが、最低でも２本はソケットに刺さっていないとキーの反応がありません。
 
-![できるだけ列をバラバラにしましょう](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2002%2057.jpg)
-列をバラバラに取り付けましょう。
+![できるだけバラバラにしましょう](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2002%2057.jpg)
+バラバラに取り付けましょう。
 
 ![コントローラーを取り付けます](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2003%2014.jpg)
 
@@ -284,11 +287,11 @@ PCB 基板、コントローラーや電池が収納できるようになって�
 
 ## 6.4. スイッチの取り付け
 
-四角の穴に準備いただいたスイッチを取り付けていきます。
+四隅の穴に準備いただいたスイッチを取り付けていきます。
 取り付け時は垂直にスイッチを取り付けるようにしてください。
 
-![四角にスイッチを取り付けた状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2017%2046.jpg)
-四角にスイッチを取り付けた状態
+![四隅にスイッチを取り付けた状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2017%2046.jpg)
+四隅にスイッチを取り付けた状態
 
 傾けて取り付けますとスイッチについているピンが曲がったり折れたりしてソケットに入らなくなります。
 ソケットとピンがうまくはまっていない場合は、キーが反応しなかったりその他の不具合の原因となります。
@@ -337,8 +340,10 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 - レイヤーに割り当てているキーに関しては、レイヤーを切り替えた時にその割り当てのキーには別のキーを割り当てない方が良いです。
 
 以上で Split-ergo40pct-alpha の制作ガイドは終了です。
-Split-ergo40pct-alpha についてのご質問や不具合等については Github の [Discussions](https://github.com/nuovotaka/split-ergo40pct-alpha/discussions) や issues へご投稿ください。
-日本語でどうぞ。なるべく早くご回答させていただきます。
+
+> [!NOTE]
+> Split-ergo40pct-alpha についてのご質問や不具合等については Github の [Discussions](https://github.com/nuovotaka/split-ergo40pct-alpha/discussions) や issues へご投稿ください。
+> 日本語でどうぞ。なるべく早くご回答させていただきます。
 
 ## 8.1. キーコードについて
 
