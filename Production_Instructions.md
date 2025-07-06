@@ -51,7 +51,8 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 ※ こちらは完成写真（マウントタイプ：インテグレーテッドマウント）になります。（参考）
 
 > [!NOTE]
-> マウントタイプは、auto-kdk で json ファイルを読込することで変更可能です。また、その他の設定も変更できます。
+> マウントタイプ等の現在の設定値です。
+> ![現在の設定値](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ebca38220acece1f4ba86774b073c12b61030210/Doc/images/auto-kdk-pages-dev-2025-07-06.png)
 
 > [!WARNING]
 > auto-kdk にて、モジュール配置（キーレイアウト、トラックボールのレイアウト）を変更すると PCB 基板が使えなくなってしまいます。
