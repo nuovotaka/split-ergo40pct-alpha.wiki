@@ -438,7 +438,7 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 
 簡単にいうと自分のアカウントにファイルのコピーを作成すること
 
-![ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cde6a69b78f9e8d4bfdb5832d98daf8f192b5f30/Doc/pdf/github-dashboard.pdf)
+[ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cde6a69b78f9e8d4bfdb5832d98daf8f192b5f30/Doc/pdf/github-dashboard.pdf)
 検索をしてファイルを探す
 
 ![ファイルのフォークの準備](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-nuovotaka-split-ergo40pct-alpha-2025-07-07-04_52_22.pdf)
