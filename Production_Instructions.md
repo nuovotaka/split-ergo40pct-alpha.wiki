@@ -28,8 +28,8 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 - [5. 修正](#5-%E4%BF%AE%E6%AD%A3)
   - [5.1. キーの反応しない部分を修正](#51-%E3%82%AD%E3%83%BC%E3%81%AE%E5%8F%8D%E5%BF%9C%E3%81%97%E3%81%AA%E3%81%84%E9%83%A8%E5%88%86%E3%82%92%E4%BF%AE%E6%AD%A3)
 - [6. 組み立て](#6-%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
-  - [6.1. トッププレート](#61-%E3%83%88%E3%83%83%E3%83%97%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
-  - [6.2. ボトムプレート](#62-%E3%83%9C%E3%83%88%E3%83%A0%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
+  - [6.1. トップケース](#61-%E3%83%88%E3%83%83%E3%83%97%E3%82%B1%E3%83%BC%E3%82%B9)
+  - [6.2. ボトムケース](#62-%E3%83%9C%E3%83%88%E3%83%A0%E3%82%B1%E3%83%BC%E3%82%B9)
   - [6.3. 組み立て](#63-%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
   - [6.4. スイッチの取り付け](#64-%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%AE%E5%8F%96%E3%82%8A%E4%BB%98%E3%81%91)
   - [6.5. キーキャップの取り付け](#65-%E3%82%AD%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97%E3%81%AE%E5%8F%96%E3%82%8A%E4%BB%98%E3%81%91)
@@ -41,6 +41,10 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
   - [7.4. キー配列の変更](#74-%E3%82%AD%E3%83%BC%E9%85%8D%E5%88%97%E3%81%AE%E5%A4%89%E6%9B%B4)
 - [8. Split-ergo40pct-alpha の使い方](#8-split-ergo40pct-alpha-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
   - [8.1. キーコードについて](#81-%E3%82%AD%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [9. Github で file を fork する方法](#9-github-%E3%81%A7-file-%E3%82%92-fork-%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+  - [9.1. Github でアカウントを作る](#91-github-%E3%81%A7%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92%E4%BD%9C%E3%82%8B)
+  - [9.2. split-ergo40pct-alpha をフォークします。](#92-split-ergo40pct-alpha-%E3%82%92%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%97%E3%81%BE%E3%81%99)
+  - [9.3. ファイルの活用](#93-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E6%B4%BB%E7%94%A8)
 
 <!-- /TOC -->
 
@@ -99,6 +103,10 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 | 2mm セラミックベアリングボール                | 3 個+    | アマゾンなど          | 支持球用 uxcell 10 個入りを購入して残りは予備部品                                                                               |
 | FFC ケーブル(0.5mm ピッチ, 6 ピン, 同一面)    | 1 本     | アマゾンなど          | 長さはトラックボールからコントローラまでのマンハッタン距離+50mm くらいあれば十分だと思います。(uxcell: 長さ 150mm を使ってます) |
 | USB ケーブル                                  | 1 本     | 遊舎工房、Amazon など | パソコンに対応したケーブル                                                                                                      |
+
+> [!NOTE]
+> ケースを発注する場合、[auto-kdk のマニュアル（JLC3DP 編）](https://github.com/sekigon-gonnoc/auto-kdk#jlc3dp%E3%81%AB%E7%99%BA%E6%B3%A8%E3%81%99%E3%82%8B) に詳しく書かれていますのでそちらを参照ください。
+> 発注に使用するファイルは、[9. Github で file を fork する方法](#9-github-%E3%81%A7-file-%E3%82%92-fork-%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を一読していただきファイルを利用してください。
 
 > [!CAUTION]
 >
@@ -315,21 +323,21 @@ Split-ergo40pct-alpha を動作させるには、ご準備いただいた コン
 
 # 6. 組み立て
 
-## 6.1. トッププレート
+## 6.1. トップケース
 
-キースイッチの穴が左右で５４個あいているプレートをトッププレートと呼びます。
+キースイッチの穴が左右で５４個あいている形状のモノをトップケースと呼びます。
 
-## 6.2. ボトムプレート
+## 6.2. ボトムケース
 
-PCB 基板、コントローラーや電池が収納できるようになっているモノをボトムプレートと呼びます。
+PCB 基板、コントローラーや電池が収納できるようになっているモノをボトムケースと呼びます。
 
-![ボトムプレートに基板、コントローラー、電池が収まった状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2014%2044.jpg)
-ボトムプレートに基板、コントローラー、電池が収まった状態
+![ボトムケースに基板、コントローラー、電池が収まった状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2014%2044.jpg)
+ボトムケースに基板、コントローラー、電池が収まった状態
 
 ## 6.3. 組み立て
 
-ボトムプレートに基板、コントローラー、電池を取り付けプレート内に納めます。
-上からトッププレートを合わせ組み付けます。
+ボトムケースに基板、コントローラー、電池を取り付けケース内に納めます。
+上からトップケースを合わせ組み付けます。
 その時、手前側のノッチのある方から合わせ最後に上部を組み付けます。
 
 ![手前側のノッチのある方](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/3afb500baeedcfc2237389f16e8c50b6784ab41c/Doc/images/2025-07-02%2014%2015%2036.jpg)
@@ -416,3 +424,40 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 ## 8.1. キーコードについて
 
 [ZMK KEYCODE](https://zmk.dev/docs/keymaps/list-of-keycodes)のサイトを参照のこと。詳しく解説されています。
+
+# 9. Github で file を fork する方法
+
+## 9.1. Github でアカウントを作る
+
+- アカウントをお持ちの方は次へ
+- メールアドレスとパスワードを設定しアカウントを作る
+
+![新規アカウントを作成した状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cde6a69b78f9e8d4bfdb5832d98daf8f192b5f30/Doc/pdf/github-dashboard.pdf)
+
+## 9.2. split-ergo40pct-alpha をフォークします。
+
+簡単にいうと自分のアカウントにファイルのコピーを作成すること
+
+![ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cde6a69b78f9e8d4bfdb5832d98daf8f192b5f30/Doc/pdf/github-dashboard.pdf)
+検索をしてファイルを探す
+
+![ファイルのフォークの準備](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-nuovotaka-split-ergo40pct-alpha-2025-07-07-04_52_22.pdf)
+
+- ファイルをフォークします
+- １から順番にクリックしてください。
+
+![ファイルのフォークをする](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-nuovotaka-split-ergo40pct-alpha-fork.pdf)
+
+- 「Create fork」でファイルをフォークします
+
+![ファイルのダウンロード](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-new-account-split-ergo40pct-alpha.pdf)
+
+- ファイルのフォークができました
+- 続いてファイルを自分の PC へコピーします
+- 順番に押下しファイルをダウンロードします
+
+## 9.3. ファイルの活用
+
+> [!NOTE]
+> ケースの発注の場合は、フォルダの中の「case」から「stl」という拡張子がついているファイルを JLC3DP へアップロードしてください。
+> ケースのマウントの方式を変更したい方は、こちらのファイルの中の「json」という拡張子がついているファイルを使って auto-kdk にアクセスし「読込」よりファイルをアップロードして変更してください。
