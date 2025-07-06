@@ -432,25 +432,25 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 - アカウントをお持ちの方は次へ
 - メールアドレスとパスワードを設定しアカウントを作る
 
-![新規アカウントを作成した状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cde6a69b78f9e8d4bfdb5832d98daf8f192b5f30/Doc/pdf/github-dashboard.pdf)
+![新規アカウントを作成した状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-dashboard.jpg)
 
 ## 9.2. split-ergo40pct-alpha をフォークします。
 
 簡単にいうと自分のアカウントにファイルのコピーを作成すること
 
-[ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cde6a69b78f9e8d4bfdb5832d98daf8f192b5f30/Doc/pdf/github-dashboard.pdf)
+![ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-search.jpg)
 検索をしてファイルを探す
 
-[ファイルのフォークの準備](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-nuovotaka-split-ergo40pct-alpha-2025-07-07-04_52_22.pdf)
+![ファイルのフォークの準備](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-nuovotaka-split-ergo40pct-alpha.jpg)
 
 - ファイルをフォークします
 - １から順番にクリックしてください。
 
-[ファイルのフォークをする](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-nuovotaka-split-ergo40pct-alpha-fork.pdf)
+![ファイルのフォークをする](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-nuovotaka-split-ergo40pct-alpha-fork_page.jpg)
 
 - 「Create fork」でファイルをフォークします
 
-[ファイルのダウンロード](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ffcf29bf162e17f8060ac89feab9f8f40855cb8d/Doc/pdf/github-new-account-split-ergo40pct-alpha.pdf)
+![ファイルのダウンロード](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-new-account-split-ergo40pct-alpha.jpg)
 
 - ファイルのフォークができました
 - 続いてファイルを自分の PC へコピーします
