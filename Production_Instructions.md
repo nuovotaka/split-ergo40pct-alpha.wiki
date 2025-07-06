@@ -383,6 +383,11 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 「split-ergo40pct」というデバイス名になります。
 こちらを PC とペアリングしてください。
 
+- 上手く接続できない時は、[zmk connection-issues](https://zmk.dev/docs/troubleshooting/connection-issues) を確認ください。
+  Windows PC で Realtek 製 や Intel 製 のチップを使っている場合や、Broadcom チップセットを搭載した古い Intel Mac をご利用の場合に稀に接続が上手くいかない時があります。
+  特に PC 側からキーボードが認識されているにも関わらず接続できない時は、[Discussions](https://github.com/nuovotaka/split-ergo40pct-alpha/discussions) で質問してください。
+  こちらでファイルを用意します。
+
 ## 7.4. キー配列の変更
 
 - 現在のキーマップは、以下です（Mac 用 US 配列）
