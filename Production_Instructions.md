@@ -41,7 +41,7 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
   - [7.4. キー配列の変更](#74-%E3%82%AD%E3%83%BC%E9%85%8D%E5%88%97%E3%81%AE%E5%A4%89%E6%9B%B4)
 - [8. Split-ergo40pct-alpha の使い方](#8-split-ergo40pct-alpha-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
   - [8.1. キーコードについて](#81-%E3%82%AD%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-- [9. Github で file を fork する方法](#9-github-%E3%81%A7-file-%E3%82%92-fork-%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+- [9. Github について](#9-github-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   - [9.1. Github でアカウントを作る](#91-github-%E3%81%A7%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92%E4%BD%9C%E3%82%8B)
   - [9.2. split-ergo40pct-alpha をフォークします。](#92-split-ergo40pct-alpha-%E3%82%92%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%97%E3%81%BE%E3%81%99)
   - [9.3. ファイルの活用](#93-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E6%B4%BB%E7%94%A8)
@@ -106,7 +106,7 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 
 > [!NOTE]
 > ケースを発注する場合、[auto-kdk のマニュアル（JLC3DP 編）](https://github.com/sekigon-gonnoc/auto-kdk#jlc3dp%E3%81%AB%E7%99%BA%E6%B3%A8%E3%81%99%E3%82%8B) に詳しく書かれていますのでそちらを参照ください。
-> 発注に使用するファイルは、[9. Github で file を fork する方法](#9-github-%E3%81%A7-file-%E3%82%92-fork-%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を一読していただきファイルを利用してください。
+> 発注に使用するファイルは、[9. Github について](#9-github-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) を一読していただきファイルを利用してください。
 
 > [!CAUTION]
 >
@@ -425,7 +425,7 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 
 [ZMK KEYCODE](https://zmk.dev/docs/keymaps/list-of-keycodes)のサイトを参照のこと。詳しく解説されています。
 
-# 9. Github で file を fork する方法
+# 9. Github について
 
 ## 9.1. Github でアカウントを作る
 
