@@ -432,25 +432,26 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 - アカウントをお持ちの方は次へ
 - メールアドレスとパスワードを設定しアカウントを作る
 
-![新規アカウントを作成した状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-dashboard.jpg)
+![新規アカウントを作成した状態](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cdd34debdedeb47b372b17a8b0afe31505ca488f/Doc/images/github-dashboard.jpg)
 
 ## 9.2. split-ergo40pct-alpha をフォークします。
 
 簡単にいうと自分のアカウントにファイルのコピーを作成すること
 
-![ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-search.jpg)
+![ファイルの検索](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cdd34debdedeb47b372b17a8b0afe31505ca488f/Doc/images/github-dashboard.jpg)
 検索をしてファイルを探す
 
-![ファイルのフォークの準備](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-nuovotaka-split-ergo40pct-alpha.jpg)
+![ファイルのフォークの準備](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cdd34debdedeb47b372b17a8b0afe31505ca488f/Doc/images/github-search.jpg)
 
 - ファイルをフォークします
 - １から順番にクリックしてください。
 
-![ファイルのフォークをする](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-nuovotaka-split-ergo40pct-alpha-fork_page.jpg)
+![ファイルのフォークをする](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cdd34debdedeb47b372b17a8b0afe31505ca488f/Doc/images/github-nuovotaka-split-ergo40pct-alpha.jpg)
+![create fork](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cdd34debdedeb47b372b17a8b0afe31505ca488f/Doc/images/github-nuovotaka-split-ergo40pct-alpha-fork_page.jpg)
 
 - 「Create fork」でファイルをフォークします
 
-![ファイルのダウンロード](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/4a184ea1a746ec14c8c758d65208088d4753442c/Doc/images/github-new-account-split-ergo40pct-alpha.jpg)
+![ファイルのダウンロード](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/cdd34debdedeb47b372b17a8b0afe31505ca488f/Doc/images/github-new-account-split-ergo40pct-alpha.jpg)
 
 - ファイルのフォークができました
 - 続いてファイルを自分の PC へコピーします
