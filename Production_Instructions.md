@@ -417,8 +417,8 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 
 ## 7.4. キー配列の変更
 
-- 現在のキーマップは、以下です（Mac 用 US 配列）
-  ![keymap](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/2feefa32c81d4cb1b458a45cba1728d7fa9a1686/keymap.png)
+- 現在のキーマップは、以下です（Mac - US 配列での表示。Windows では Command などが Win 用 に対応します。）
+  ![keymap](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/175ff4344828e36393f3744472cfa42e9bf12f41/images/keymap.png)
 
 [Keymap-editor](https://github.com/nickcoutsos/keymap-editor) Github のページの README をよく読み [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) にアクセスしてキーマップを変更してください。
 キーマップ変更後は、ソフトウエアの書き換えが必要になります。
