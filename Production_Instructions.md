@@ -418,6 +418,9 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 ## 7.4. キー配列の変更
 
 - 現在のキーマップは、以下です（Mac - US 配列での表示。Windows では Command などが Win 用 に対応します。）
+- Layer 5(Scroll)は、そのレイヤーに移動することでトラックボールを操作することで縦に長い画面のスクロールに対応します。
+- 現在は、デフォルトレイヤーと Scroll レイヤーを行き来できるようにトグルボタンに割り当てています。keymap-editor だけでは、この Scroll レイヤーの設定が難しくなっています。コードを記述してあるため。
+
   ![keymap](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/175ff4344828e36393f3744472cfa42e9bf12f41/images/keymap.png)
 
 [Keymap-editor](https://github.com/nickcoutsos/keymap-editor) Github のページの README をよく読み [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) にアクセスしてキーマップを変更してください。
