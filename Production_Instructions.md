@@ -419,7 +419,8 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 
 - 現在のキーマップは、以下です（Mac - US 配列での表示。Windows では Command などが Win 用 に対応します。）
 - Layer 5(Scroll)は、そのレイヤーに移動することでトラックボールを操作することで縦に長い画面のスクロールに対応します。
-- 現在は、デフォルトレイヤーと Scroll レイヤーを行き来できるようにトグルボタンに割り当てています。keymap-editor だけでは、この Scroll レイヤーの設定が難しくなっています。コードを記述してあるため。
+- 現在は、デフォルトレイヤーと Snipe レイヤーを行き来できるようにトグルボタンに割り当てています。keymap-editor だけでは、この Scroll レイヤーの設定が難しくなっています。コードを記述してあるため。
+- そして Snipe レイヤーのボタンとレイヤー１のボタンを同時に押すと Scroll（レイヤー６）になり、Snipe レイヤーのボタンとレイヤー２のボタンを押すと Scroll Snipe（レイヤー７）になります。(コンボ設定です)
 
   ![keymap](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/5d541e767d1bf3c5d4ee50f8fab55925c89e89cb/images/keymap.png)
 
