@@ -421,7 +421,7 @@ Split-ergo40pct-alpha では 最新の [Releases](https://github.com/nuovotaka/s
 - Layer 5(Scroll)は、そのレイヤーに移動することでトラックボールを操作することで縦に長い画面のスクロールに対応します。
 - 現在は、デフォルトレイヤーと Scroll レイヤーを行き来できるようにトグルボタンに割り当てています。keymap-editor だけでは、この Scroll レイヤーの設定が難しくなっています。コードを記述してあるため。
 
-  ![keymap](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/175ff4344828e36393f3744472cfa42e9bf12f41/images/keymap.png)
+  ![keymap](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/5d541e767d1bf3c5d4ee50f8fab55925c89e89cb/images/keymap.png)
 
 [Keymap-editor](https://github.com/nickcoutsos/keymap-editor) Github のページの README をよく読み [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) にアクセスしてキーマップを変更してください。
 キーマップ変更後は、ソフトウエアの書き換えが必要になります。
