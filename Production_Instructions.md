@@ -57,7 +57,7 @@ Split-ergo40pct-alpha(無線分割 40 パーセント＋ α)
 > [!NOTE]
 >
 > - マウントタイプ等の現在の設定値です。
-> - ![現在の設定値](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ebca38220acece1f4ba86774b073c12b61030210/Doc/images/auto-kdk-pages-dev-2025-07-06.png)
+>   ![現在の設定値](https://github.com/nuovotaka/split-ergo40pct-alpha/blob/ebca38220acece1f4ba86774b073c12b61030210/Doc/images/auto-kdk-pages-dev-2025-07-06.png)
 
 > [!WARNING]
 >
